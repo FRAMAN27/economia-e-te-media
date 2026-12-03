@@ -1,0 +1,24 @@
+{
+ "riferimento": {
+  "file": "riferimento.wav",
+  "testo": "Mancano ventimila euro. E siccome non c'è nessun muro a separare i due recinti, i creditori possono rivolgersi ai beni personali di Luca: i risparmi, la macchina, perfino la casa."
+ },
+ "prova": [
+  {
+   "id": "c2671a1acd68",
+   "testo": "Partiamo dalla ditta individuale, che è la scelta più semplice. Luca va dal commercialista, apre la partita IVA e in pochi giorni la pizzeria è aperta.",
+   "mac": "mac_c2671a1acd68.wav"
+  },
+  {
+   "id": "8a4b3ee28fdd",
+   "testo": "In questo caso Luca perde i ventimila euro che aveva messo nella pizzeria, più altri ventimila euro di beni personali: quarantamila euro in tutto.",
+   "mac": "mac_8a4b3ee28fdd.wav"
+  },
+  {
+   "id": "7cccc2123297",
+   "testo": "E allora chi fa cosa? Vediamo come è organizzata un'azienda: le funzioni aziendali, l'organigramma e tutte le persone che ruotano intorno alla pizzeria.",
+   "mac": "mac_7cccc2123297.wav"
+  }
+ ],
+ "formato": "wav mono 24000 Hz, motore VoxCPM2, voce EMT Narratrice IT"
+}
