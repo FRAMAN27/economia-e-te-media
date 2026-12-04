@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><title>Autorizzazione completata</title></head>
+<body style="font-family:sans-serif;max-width:640px;margin:40px auto">
+<h1>Autorizzazione completata</h1>
+<p>Puoi chiudere questa pagina.</p>
+<p>Codice: <code id="c"></code></p>
+<script>document.getElementById('c').textContent=(new URLSearchParams(location.search).get('code')||new URLSearchParams(location.search).get('error')||'');</script>
+</body></html>
